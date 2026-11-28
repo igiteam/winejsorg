@@ -72,7 +72,7 @@ function VisionPage() {
         title={<>Any Windows app becomes <span className="text-gradient-brand">a link.</span></>}
         desc="From a 1998 shareware game to a professional 3D modeling tool — share the URL, anyone clicks it, the app runs. No install. No compatibility checks. No 'sorry, this only works on Windows.'"
       >
-        <GlowButton href="https://github.com">
+        <GlowButton href="https://github.com/igiteam/winejs">
           <Github className="h-4 w-4" /> Contribute on GitHub
         </GlowButton>
         <GlowButton variant="secondary" href="/install">
@@ -233,7 +233,7 @@ function VisionPage() {
                 </p>
                 <div className="mt-6 flex flex-wrap gap-3">
                   <GlowButton href="#"><MessageCircle className="h-4 w-4" /> Join Discord</GlowButton>
-                  <GlowButton variant="secondary" href="https://github.com"><Github className="h-4 w-4" /> GitHub</GlowButton>
+                  <GlowButton variant="secondary" href="https://github.com/igiteam/winejs"><Github className="h-4 w-4" /> GitHub</GlowButton>
                 </div>
               </div>
               <div className="text-sm text-white/70">
