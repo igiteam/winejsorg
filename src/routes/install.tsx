@@ -49,7 +49,7 @@ const REQUIRED = [
     title: "WineJS Firefox Add-on",
     desc: "DigitalOcean Droplet Manager — one-click droplet creation + integrated installer.",
     cta: "Install add-on",
-    href: "#",
+    href: "https://addons.mozilla.org/en-GB/firefox/addon/winejs-digital-ocean-installer/",
     color: "oklch(0.62 0.25 295)",
   },
   {
@@ -57,7 +57,7 @@ const REQUIRED = [
     title: "DigitalOcean Terminal",
     desc: "Terminal integration, script runner, quick deploy — all inside your browser tab.",
     cta: "Install add-on",
-    href: "#",
+    href: "https://addons.mozilla.org/en-GB/firefox/addon/digitalocean-manager/",
     color: "oklch(0.65 0.2 250)",
   },
 ];
