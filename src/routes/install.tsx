@@ -81,7 +81,7 @@ function InstallPage() {
         title={<>Your WebOS, live in <span className="text-gradient-brand">under 10 minutes.</span></>}
         desc="Three tools. One command. One domain that hosts unlimited apps forever."
       >
-        <GlowButton href="https://github.com">
+        <GlowButton href="https://github.com/igiteam/winejs">
           <Github className="h-4 w-4" /> Star on GitHub
         </GlowButton>
         <GlowButton variant="secondary" href="/apps">
@@ -95,7 +95,7 @@ function InstallPage() {
           <div className="mb-3 flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-white/50">
             <Terminal className="h-3.5 w-3.5" /> Quick deploy on any Linux server
           </div>
-          <CopyCommand command={`curl -o "winejs.sh" "https://cdn.gitgpt.chat/rtx/winejs.sh" && chmod +x "winejs.sh" && sudo ./"winejs.sh"`} />
+          <CopyCommand command={`curl -o "winejs.sh" "https://raw.githubusercontent.com/igiteam/winejs/refs/heads/main/winejs.sh" && chmod +x "winejs.sh" && sudo ./"winejs.sh"`} />
           <p className="mt-4 text-center text-sm text-white/50">
             WineJS is fully open-source · inspect it, fork it, contribute. No secrets. No lock-in.
           </p>
@@ -232,7 +232,7 @@ function InstallPage() {
             <GlowButton href="/apps">
               Explore 40+ apps <ArrowRight className="h-4 w-4" />
             </GlowButton>
-            <GlowButton variant="secondary" href="https://cdn.gitgpt.chat/rtx/winejs.sh">
+            <GlowButton variant="secondary" href="https://raw.githubusercontent.com/igiteam/winejs/refs/heads/main/winejs.sh">
               <Download className="h-4 w-4" /> Download script
             </GlowButton>
           </div>
