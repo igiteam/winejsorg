@@ -293,7 +293,7 @@ function AppsPage() {
           ))}
         </div>
         <div className="mx-auto mt-12 max-w-4xl">
-          <CopyCommand command="curl -o install.sh https://cdn.gitgpt.chat/rtx/winejs_install_forgejo.sh && sudo bash install.sh" />
+          <CopyCommand command="curl -o winejs.sh https://raw.githubusercontent.com/igiteam/winejs/refs/heads/main/winejs.sh && chmod +x winejs.sh && sudo ./winejs.sh" />
         </div>
       </section>
     </>
