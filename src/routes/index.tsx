@@ -304,7 +304,7 @@ function Hero() {
             <GlowButton href="/install">
               Try it now <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </GlowButton>
-            <GlowButton variant="secondary" href="https://github.com">
+            <GlowButton variant="secondary" href="https://github.com/igiteam/winejs">
               <Github className="h-4 w-4" /> GitHub
             </GlowButton>
           </motion.div>
@@ -509,7 +509,7 @@ function Features() {
 const CODE_LINES = [
   { t: "$ ", c: "text-white/40" },
   { t: "curl -o winejs.sh", c: "text-white" },
-  { t: " https://cdn.gitgpt.chat/rtx/winejs.sh\n", c: "text-[oklch(0.65_0.2_250)]" },
+  { t: " https://raw.githubusercontent.com/igiteam/winejs/refs/heads/main/winejs.sh\n", c: "text-[oklch(0.65_0.2_250)]" },
   { t: "$ ", c: "text-white/40" },
   { t: "chmod +x winejs.sh && sudo ./winejs.sh\n", c: "text-white" },
   { t: "\n✔ Wine 9.0 detected\n", c: "text-emerald-300" },
