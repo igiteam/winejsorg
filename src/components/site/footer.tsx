@@ -17,13 +17,13 @@ const COLS = [
 
 const EXT_COLS = [
   { title: "Community", links: [
-    { label: "GitHub", href: "https://github.com" },
+    { label: "GitHub", href: "https://github.com/igiteam/winejs" },
     { label: "Discord", href: "#" },
     { label: "Support Us", href: "#" },
     { label: "MultiBash", href: "#" },
   ]},
   { title: "Resources", links: [
-    { label: "Install Script", href: "https://cdn.gitgpt.chat/rtx/winejs.sh" },
+    { label: "Install Script", href: "https://raw.githubusercontent.com/igiteam/winejs/refs/heads/main/winejs.sh" },
     { label: "Docs", href: "#" },
     { label: "License", href: "#" },
   ]},
