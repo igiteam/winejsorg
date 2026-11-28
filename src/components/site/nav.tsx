@@ -57,7 +57,7 @@ export function Nav() {
         </div>
         <div className="hidden items-center gap-2 md:flex">
           <a
-            href="https://github.com"
+            href="https://github.com/igiteam/winejs"
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center gap-2 rounded-xl px-3 py-2 text-sm text-white/80 hover:text-white"
